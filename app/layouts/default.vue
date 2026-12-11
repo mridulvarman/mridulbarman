@@ -1,17 +1,14 @@
 <template>
-    <div class="default-layout min-h-screen text-foreground">
-        <the-navbar />
-        <div class="min-h-[calc(100vh-5rem)]">
-            <slot />
-        </div>
-        <the-footer />
+  <div class="default-layout">
+    <TheNavbar />
+    <div class="page-content">
+      <slot />
     </div>
+    <TheFooter />
+  </div>
 </template>
 
-<script setup>
-
-</script>
-
-<style lang="postcss" scoped>
-
+<style scoped>
+.default-layout { display: flex; flex-direction: column; min-height: 100vh; }
+.page-content { flex: 1; min-width: 0; }
 </style>

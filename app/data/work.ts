@@ -2,11 +2,14 @@ export type WorkType = 'video' | 'full-stack' | 'design'
 
 export type WorkProject = {
   id: string
+  slug?: string
+  featured?: boolean
   type: WorkType
   typeLabel: string
   title: string
   description: string
   mediaLabel: string
+  poster?: string
   embedUrl?: string
   url?: string
   details: {
@@ -16,6 +19,29 @@ export type WorkProject = {
     overview: string
     deliverables: string[]
   }
+}
+
+export function linkedThumbnail(project: WorkProject) {
+  for (const source of [project.embedUrl, project.url]) {
+    if (!source || !URL.canParse(source)) continue
+    const url = new URL(source)
+    const host = url.hostname.replace(/^www\./, '')
+    if (host === 'github.com') {
+      const [owner, repo] = url.pathname.split('/').filter(Boolean)
+      if (owner && repo) return `https://opengraph.githubassets.com/1/${owner}/${repo}`
+    }
+    const parts = url.pathname.split('/').filter(Boolean)
+    let id: string | null | undefined
+    if (host === 'youtu.be') id = parts[0]
+    if (host === 'youtube.com' || host === 'youtube-nocookie.com') {
+      id = url.searchParams.get('v') ?? (['embed', 'shorts'].includes(parts[0] ?? '') ? parts[1] : undefined)
+    }
+    if (id && /^[A-Za-z0-9_-]{11}$/.test(id)) return `https://i.ytimg.com/vi/${id}/hqdefault.jpg`
+  }
+}
+
+export function filmPoster(project: WorkProject) {
+  return project.poster ?? (project.type === 'video' ? linkedThumbnail(project) : undefined)
 }
 
 export type WorkCategory = {
@@ -35,11 +61,14 @@ export const projectCategories: WorkCategory[] = [
     projects: [
       {
         id: 'video-01',
+        slug: 'gods-and-goddesses',
+        featured: true,
         type: 'video',
         typeLabel: 'Video Editing',
         title: 'GODS & GODDESSES',
         description: 'A culture-led visual essay shaped around atmosphere, heritage, and human stories.',
         mediaLabel: 'VIDEO',
+        poster: '/images/gods-and-goddesses.jpg',
         embedUrl: 'https://www.youtube-nocookie.com/embed/S0USpwBarKE',
         url: 'https://youtu.be/S0USpwBarKE',
         details: {
@@ -52,11 +81,14 @@ export const projectCategories: WorkCategory[] = [
       },
       {
         id: 'video-02',
+        slug: 'history-and-origin',
+        featured: true,
         type: 'video',
         typeLabel: 'Video Editing',
         title: 'HISTORY & ORIGIN',
         description: 'A documentary-style edit that turns history into a clear, visual narrative.',
         mediaLabel: 'VIDEO',
+        poster: '/images/history-and-origin.jpg',
         embedUrl: 'https://www.youtube-nocookie.com/embed/V-bSnXeT12g',
         url: 'https://youtu.be/V-bSnXeT12g',
         details: {
@@ -92,6 +124,8 @@ export const projectCategories: WorkCategory[] = [
     projects: [
       {
         id: 'stack-01',
+        slug: 'mb-studio-ae',
+        featured: true,
         type: 'full-stack',
         typeLabel: 'Full Stack',
         title: 'MB STUDIO AE',
@@ -192,3 +226,10 @@ export const projectCategories: WorkCategory[] = [
     ],
   },
 ]
+
+// A public slug gives a project its gallery entry and permanent detail URL.
+export const publishedProjects = projectCategories
+  .flatMap(category => category.projects)
+  .filter((project): project is WorkProject & { slug: string } => Boolean(project.slug))
+
+export const featuredProjects = publishedProjects.filter(project => project.featured)

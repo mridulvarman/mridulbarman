@@ -1,0 +1,81 @@
+@font-face { font-family: 'Inter'; src: url('/fonts/Inter-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Inter'; src: url('/fonts/Inter-ExtraBold.ttf') format('truetype'); font-weight: 700 900; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Mridul Hand'; src: url('/fonts/Mridul_Handwriting_Authentic.ttf') format('truetype'); font-display: swap; }
+
+@font-face { font-family: 'Neue Montreal'; src: url('/fonts/NeueMontreal-Medium.otf') format('opentype'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Instrument Serif'; src: url('/fonts/InstrumentSerif-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Instrument Serif'; src: url('/fonts/InstrumentSerif-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; font-display: swap; }
+
+:root {
+  --accent: #c5e69b;
+  --mono: 'Courier New', monospace;
+  --journal-width: min(90%, 88rem);
+  --font-body: 'Neue Montreal', 'Inter', system-ui, sans-serif;
+  --font-display: var(--font-body);
+  --font-editorial: 'Instrument Serif', Georgia, serif;
+  --navy: #090909;
+  --ocean: #242424;
+  --ivory: #fff;
+  --stock: #0c0d0b;
+  --ink: #f1eee6;
+  --quiet: #aaafa5;
+  --rule: #373b32;
+  --brand: #fff;
+  --brand-text: #fff;
+  --display: var(--brand);
+  --blush: #151713;
+  --desk-surface: #272727;
+  --signal: #292929;
+  --signal-hover: #404040;
+  --on-signal: #fff;
+  --control-hover: #323232;
+  --focus: #fff;
+  --control-radius: .55rem;
+  --page-width: min(90%, 1280px);
+  color-scheme: dark;
+  font-family: var(--font-body);
+  background: var(--stock);
+  color: var(--ink);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: 76px; }
+body {
+  background: var(--stock);
+  accent-color: var(--ink);
+  margin: 0; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-weight: 800; }
+img, svg, canvas { display: block; }
+img { max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea { color: inherit; font: inherit; }
+button { padding: 0; border: 0; background: transparent; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+::selection { background: var(--signal); color: var(--on-signal); }
+.ui-field {
+  width: 100%;
+  min-height: 44px;
+  padding: .7rem .8rem;
+  border: 1px solid var(--rule);
+  border-radius: var(--control-radius);
+  background: var(--blush);
+  transition: border-color .2s ease, background-color .2s ease;
+}
+.ui-field:hover { border-color: var(--quiet); }
+.ui-field:focus { border-color: var(--brand-text); background: var(--blush); }
+.ui-field:disabled { opacity: .65; }
+textarea.ui-field { resize: vertical; }
+.project-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.75rem, 2vw, 1.5rem);
+}
+@media (max-width: 650px) {
+  .project-gallery { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+}
+.page-enter-active, .page-leave-active { transition: opacity .34s ease, transform .34s cubic-bezier(.2,.7,.2,1); }
+.page-enter-from { opacity: 0; transform: translateY(1.4rem) scale(.996); }
+.page-leave-to { opacity: 0; transform: translateY(-1rem) scale(.998); }
+@media (prefers-reduced-motion: reduce) { .ui-field { transition: none; } .page-enter-active, .page-leave-active { transition: none; } }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }

@@ -1,0 +1,53 @@
+<svg width="1440" height="759" viewBox="0 0 1440 759" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="ink-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#062e55"/>
+    </pattern>
+    <pattern id="cream-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#faf8fc"/>
+    </pattern>
+    <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(34)">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#062e55" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+
+  <g opacity=".07" stroke="#062e55" fill="none">
+    <path d="M-30 706 C110 640 172 522 316 542 C460 562 468 704 620 692 C772 680 758 520 902 502 C1046 484 1082 642 1222 622 C1322 608 1372 546 1462 560" stroke-width="2.4"/>
+    <path d="M-20 620 C70 566 108 466 212 462 C316 458 344 566 430 604 C516 642 596 616 638 546 C680 476 656 386 742 358 C828 330 906 410 960 494" stroke-width="1.8"/>
+    <path d="M880 -40 C936 74 1042 120 1132 96 C1222 72 1250 -12 1320 -30" stroke-width="2"/>
+    <circle cx="1186" cy="180" r="118" stroke-width="1.8"/>
+    <circle cx="1186" cy="180" r="92" stroke-width="1.2"/>
+    <circle cx="182" cy="636" r="150" stroke-width="1.4"/>
+    <path d="M60 300 C112 262 176 268 202 316 C228 364 196 424 144 420 C92 416 70 356 106 326" stroke-width="1.6"/>
+    <path d="M1252 470 C1300 436 1360 446 1382 492 C1404 538 1372 590 1324 584" stroke-width="1.6"/>
+  </g>
+
+  <g opacity=".05">
+    <rect x="0" y="0" width="470" height="290" fill="url(#ink-dots)"/>
+    <rect x="986" y="438" width="454" height="321" fill="url(#cream-dots)"/>
+  </g>
+
+  <g opacity=".08" fill="#062e55">
+    <path d="M330 150 C332 160 335 163 345 165 C335 167 332 170 330 180 C328 170 325 167 315 165 C325 163 328 160 330 150 Z"/>
+    <path d="M1084 288 C1085 295 1087 297 1094 298 C1087 299 1085 301 1084 308 C1083 301 1081 299 1074 298 C1081 297 1083 295 1084 288 Z"/>
+    <circle cx="740" cy="80" r="4"/>
+    <circle cx="1390" cy="364" r="3"/>
+    <circle cx="92" cy="486" r="3"/>
+    <path d="M456 640 h14 M463 633 v14"/>
+    <path d="M1216 78 h12 M1222 72 v12"/>
+    <path d="M760 400 l10 10 M770 400 l-10 10"/>
+  </g>
+
+  <g opacity=".05">
+    <path d="M0 759 L190 569 L316 569 L0 885 Z" fill="url(#hatch)"/>
+    <path d="M1440 0 L1246 194 L1120 194 L1440 -130 Z" fill="url(#hatch)"/>
+  </g>
+
+  <g opacity=".09" stroke="#faf8fc" fill="none" stroke-linecap="round">
+    <path d="M540 96 C566 70 610 84 606 116 C602 148 562 154 548 128" stroke-width="1.8"/>
+    <path d="M208 242 C222 230 240 236 238 252 C236 268 216 270 210 258" stroke-width="1.4"/>
+    <path d="M1148 690 C1170 668 1206 680 1202 706 C1198 732 1164 736 1152 714" stroke-width="1.6"/>
+    <path d="M356 380 v18 M347 389 h18" stroke-width="1.6"/>
+    <path d="M936 148 v14 M929 155 h14" stroke-width="1.4"/>
+  </g>
+</svg>

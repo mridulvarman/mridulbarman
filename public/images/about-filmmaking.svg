@@ -1,0 +1,90 @@
+<svg width="515" height="543" viewBox="0 0 515 543" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="wobble" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.014 0.02" numOctaves="1" seed="19" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="clapbar">
+      <rect x="0" y="0" width="112" height="26" rx="6"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#wobble)">
+    <ellipse cx="258" cy="534" rx="228" ry="9" fill="#062e55"/>
+
+    <!-- film strip on floor -->
+    <g transform="rotate(-9 150 484)">
+      <rect x="4" y="464" width="296" height="38" rx="4" fill="#062e55"/>
+      <g fill="#faf8fc">
+        <rect x="12" y="468" width="10" height="6" rx="1"/><rect x="34" y="468" width="10" height="6" rx="1"/><rect x="56" y="468" width="10" height="6" rx="1"/>
+        <rect x="78" y="468" width="10" height="6" rx="1"/><rect x="100" y="468" width="10" height="6" rx="1"/><rect x="122" y="468" width="10" height="6" rx="1"/>
+        <rect x="144" y="468" width="10" height="6" rx="1"/><rect x="166" y="468" width="10" height="6" rx="1"/><rect x="188" y="468" width="10" height="6" rx="1"/>
+        <rect x="210" y="468" width="10" height="6" rx="1"/><rect x="232" y="468" width="10" height="6" rx="1"/><rect x="254" y="468" width="10" height="6" rx="1"/>
+        <rect x="276" y="468" width="10" height="6" rx="1"/>
+        <rect x="12" y="492" width="10" height="6" rx="1"/><rect x="34" y="492" width="10" height="6" rx="1"/><rect x="56" y="492" width="10" height="6" rx="1"/>
+        <rect x="78" y="492" width="10" height="6" rx="1"/><rect x="100" y="492" width="10" height="6" rx="1"/><rect x="122" y="492" width="10" height="6" rx="1"/>
+        <rect x="144" y="492" width="10" height="6" rx="1"/><rect x="166" y="492" width="10" height="6" rx="1"/><rect x="188" y="492" width="10" height="6" rx="1"/>
+        <rect x="210" y="492" width="10" height="6" rx="1"/><rect x="232" y="492" width="10" height="6" rx="1"/><rect x="254" y="492" width="10" height="6" rx="1"/>
+        <rect x="276" y="492" width="10" height="6" rx="1"/>
+      </g>
+      <g>
+        <rect x="20" y="478" width="40" height="12" rx="2" fill="#b88489"/>
+        <rect x="70" y="478" width="40" height="12" rx="2" fill="#faf8fc"/>
+        <rect x="120" y="478" width="40" height="12" rx="2" fill="#b88489"/>
+        <rect x="170" y="478" width="40" height="12" rx="2" fill="#faf8fc"/>
+        <rect x="220" y="478" width="40" height="12" rx="2" fill="#b88489"/>
+      </g>
+    </g>
+
+    <!-- tripod -->
+    <path d="M244 382 H268 L278 512 H260 Z" fill="#062e55"/>
+    <path d="M218 378 H240 L166 518 L146 514 Z" fill="#faf8fc" stroke="#062e55" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M264 378 H286 L364 516 L344 520 Z" fill="#faf8fc" stroke="#062e55" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M204 352 H314 L294 384 H224 Z" fill="#faf8fc" stroke="#062e55" stroke-width="7" stroke-linejoin="round"/>
+
+    <!-- reels -->
+    <rect x="166" y="164" width="20" height="50" fill="#062e55"/>
+    <rect x="286" y="164" width="20" height="46" fill="#062e55"/>
+    <circle cx="178" cy="136" r="48" fill="#faf8fc" stroke="#062e55" stroke-width="7"/>
+    <circle cx="178" cy="136" r="9" fill="#062e55"/>
+    <path d="M178 136 L202 118 M178 136 L158 157 M178 136 L160 116" stroke="#062e55" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="296" cy="122" r="38" fill="#b88489" stroke="#062e55" stroke-width="7"/>
+    <circle cx="296" cy="122" r="8" fill="#faf8fc" stroke="#062e55" stroke-width="4"/>
+    <path d="M296 122 L314 108 M296 122 L280 138 M296 122 L278 108" stroke="#faf8fc" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- camera body -->
+    <rect x="110" y="204" width="252" height="148" rx="18" fill="#b88489" stroke="#062e55" stroke-width="7"/>
+    <rect x="126" y="226" width="50" height="106" rx="10" fill="#faf8fc" stroke="#062e55" stroke-width="6"/>
+    <path d="M138 274 H164 M138 288 H164 M138 302 H164" stroke="#062e55" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="151" cy="248" r="10" fill="#b88489" stroke="#062e55" stroke-width="4"/>
+    <rect x="286" y="184" width="56" height="24" rx="6" fill="#062e55"/>
+    <rect x="304" y="162" width="20" height="24" rx="4" fill="#062e55"/>
+
+    <!-- crank -->
+    <circle cx="104" cy="258" r="14" fill="#faf8fc" stroke="#062e55" stroke-width="6"/>
+    <path d="M104 258 L82 236" stroke="#062e55" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="78" cy="232" r="9" fill="#b88489" stroke="#062e55" stroke-width="5"/>
+
+    <!-- lens -->
+    <circle cx="352" cy="282" r="54" fill="#faf8fc" stroke="#062e55" stroke-width="7"/>
+    <circle cx="352" cy="282" r="38" fill="#b88489" stroke="#062e55" stroke-width="6"/>
+    <circle cx="352" cy="282" r="22" fill="#062e55"/>
+    <circle cx="342" cy="270" r="7" fill="#faf8fc"/>
+
+    <!-- clapperboard -->
+    <g transform="translate(378 424) rotate(8)">
+      <rect x="0" y="0" width="112" height="88" rx="6" fill="#faf8fc" stroke="#062e55" stroke-width="6"/>
+      <rect x="0" y="0" width="112" height="26" rx="6" fill="#b88489" stroke="#062e55" stroke-width="6"/>
+      <g clip-path="url(#clapbar)" stroke="#062e55" stroke-width="10">
+        <path d="M12 -8 L34 34"/><path d="M44 -8 L66 34"/><path d="M76 -8 L98 34"/><path d="M108 -8 L130 34"/>
+      </g>
+      <path d="M16 46 H84 M16 60 H70 M16 74 H88" stroke="#062e55" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="94" cy="74" r="6" fill="#b88489" stroke="#062e55" stroke-width="3"/>
+    </g>
+
+    <g fill="#062e55">
+      <path d="M82 96 C84 106 87 109 97 111 C87 113 84 116 82 126 C80 116 77 113 67 111 C77 109 80 106 82 96 Z"/>
+      <path d="M438 106 C440 116 443 119 453 121 C443 123 440 126 438 136 C436 126 433 123 423 121 C433 119 436 116 438 106 Z" fill="#b88489"/>
+      <path d="M56 186 C57 192 59 194 65 195 C59 196 57 198 56 204 C55 198 53 196 47 195 C53 194 55 192 56 186 Z" fill="#b88489"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,79 @@
+<svg width="587" height="410" viewBox="0 0 587 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="wobble" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.014 0.02" numOctaves="1" seed="11" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="screen">
+      <rect x="180" y="62" width="208" height="150" rx="9"/>
+    </clipPath>
+  </defs>
+  <g filter="url(#wobble)">
+    <ellipse cx="294" cy="392" rx="254" ry="10" fill="#062e55"/>
+
+    <g fill="#062e55">
+      <path d="M512 94 C514 104 517 107 527 109 C517 111 514 114 512 124 C510 114 507 111 497 109 C507 107 510 104 512 94 Z"/>
+      <path d="M418 64 C419 71 421 73 428 74 C421 75 419 77 418 84 C417 77 415 75 408 74 C415 73 417 71 418 64 Z" fill="#b88489"/>
+      <path d="M46 160 C47 167 49 169 56 170 C49 171 47 173 46 180 C45 173 43 171 36 170 C43 169 45 167 46 160 Z" fill="#b88489"/>
+    </g>
+
+    <rect x="258" y="224" width="26" height="74" fill="#062e55"/>
+    <rect x="230" y="298" width="82" height="14" rx="7" fill="#faf8fc" stroke="#062e55" stroke-width="6"/>
+    <rect x="168" y="50" width="232" height="174" rx="18" fill="#faf8fc" stroke="#062e55" stroke-width="7"/>
+    <rect x="180" y="62" width="208" height="150" rx="9" fill="#e6ddea" stroke="#062e55" stroke-width="5"/>
+
+    <g clip-path="url(#screen)">
+      <rect x="180" y="62" width="208" height="42" fill="#b88489"/>
+      <circle cx="198" cy="83" r="4.5" fill="#faf8fc"/>
+      <circle cx="213" cy="83" r="4.5" fill="#faf8fc"/>
+      <circle cx="228" cy="83" r="4.5" fill="#faf8fc"/>
+      <rect x="196" y="120" width="82" height="9" rx="4.5" fill="#062e55"/>
+      <rect x="196" y="137" width="60" height="7" rx="3.5" fill="#062e55" opacity=".65"/>
+      <rect x="196" y="151" width="74" height="7" rx="3.5" fill="#062e55" opacity=".65"/>
+      <rect x="196" y="168" width="84" height="36" rx="6" fill="#b88489"/>
+      <path d="M204 196 L219 177 L231 190 L243 179 L254 196 Z" fill="#faf8fc"/>
+      <circle cx="246" cy="177" r="5" fill="#faf8fc"/>
+      <rect x="296" y="120" width="76" height="84" rx="6" fill="#faf8fc" stroke="#062e55" stroke-width="4"/>
+      <circle cx="334" cy="145" r="12" fill="#b88489"/>
+      <path d="M304 188 L324 158 L344 180 L354 168 L364 188 Z" fill="#062e55"/>
+      <rect x="296" y="212" width="52" height="6" rx="3" fill="#062e55" opacity=".55"/>
+    </g>
+
+    <!-- plant leaves -->
+    <path d="M78 258 C64 232 48 224 34 220 C36 244 54 256 78 258 Z" fill="#faf8fc" stroke="#062e55" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M84 258 C80 220 86 188 100 166 C116 192 106 232 84 258 Z" fill="#faf8fc" stroke="#062e55" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M88 258 C104 230 122 220 138 218 C132 244 112 256 88 258 Z" fill="#b88489" stroke="#062e55" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M82 258 C74 244 62 240 52 242 C60 254 70 260 82 258 Z" fill="#062e55"/>
+    <path d="M84 256 C84 228 88 204 96 184 M85 256 C96 238 110 228 124 222" stroke="#062e55" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- plant pot -->
+    <rect x="44" y="254" width="76" height="12" rx="6" fill="#faf8fc" stroke="#062e55" stroke-width="6"/>
+    <path d="M50 264 H114 L108 304 C107 309 103 312 98 312 H66 C61 312 57 309 56 304 Z" fill="#b88489" stroke="#062e55" stroke-width="7" stroke-linejoin="round"/>
+
+    <!-- coffee on books -->
+    <rect x="118" y="300" width="50" height="12" rx="4" fill="#b88489" stroke="#062e55" stroke-width="4"/>
+    <path d="M126 260 H162 V286 C162 295 155 300 144 300 C133 300 126 295 126 286 Z" fill="#faf8fc" stroke="#062e55" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M162 268 C178 265 181 280 172 290 C169 293 165 294 162 293" fill="none" stroke="#062e55" stroke-width="6" stroke-linecap="round"/>
+    <path d="M136 254 C131 246 141 240 136 232 M150 254 C145 246 155 240 150 232" stroke="#062e55" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- camera -->
+    <rect x="468" y="212" width="54" height="22" rx="5" fill="#062e55"/>
+    <rect x="446" y="230" width="116" height="82" rx="12" fill="#b88489" stroke="#062e55" stroke-width="7"/>
+    <rect x="462" y="250" width="84" height="10" rx="5" fill="#faf8fc"/>
+    <circle cx="504" cy="278" r="28" fill="#faf8fc" stroke="#062e55" stroke-width="7"/>
+    <circle cx="504" cy="278" r="15" fill="#062e55"/>
+    <circle cx="497" cy="271" r="4.5" fill="#faf8fc"/>
+    <circle cx="546" cy="219" r="7" fill="#faf8fc" stroke="#062e55" stroke-width="5"/>
+
+    <!-- desk -->
+    <rect x="28" y="312" width="532" height="24" rx="9" fill="#faf8fc" stroke="#062e55" stroke-width="7"/>
+    <path d="M74 336 V392 M514 336 V392" stroke="#062e55" stroke-width="14" stroke-linecap="round"/>
+    <path d="M82 344 L124 358 M506 344 L464 358" stroke="#062e55" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- keyboard -->
+    <rect x="214" y="316" width="164" height="24" rx="9" fill="#faf8fc" stroke="#062e55" stroke-width="6"/>
+    <path d="M230 324 H246 M254 324 H262 M270 324 H278 M286 324 H294 M302 324 H310 M318 324 H326 M334 324 H342 M230 331 H338 M346 324 H358" stroke="#062e55" stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M382 336 C383 342 385 344 391 345 C385 346 383 348 382 354 C381 348 379 346 373 345 C379 344 381 342 382 336 Z" fill="#b88489"/>
+  </g>
+</svg>

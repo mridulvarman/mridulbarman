@@ -1,10 +1,9 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
-import tailwindcss from '@tailwindcss/vite'
-
 export default defineNuxtConfig({
   compatibilityDate: '2026-03-01',
   devtools: { enabled: true },
   app: {
+    pageTransition: { name: 'page', mode: 'out-in' },
     head: {
       title: 'Mridul Barman',
       meta: [
@@ -17,17 +16,14 @@ export default defineNuxtConfig({
         {
           rel: 'icon',
           type: 'image/svg+xml',
-          href: 'data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-family=%22sans-serif%22 fill=%22%231111ee%22 font-weight=%22bold%22>M</text></svg>'
+          href: 'data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%23101010%22/><path fill=%22%23fafafa%22 d=%22M15 77V23h15l20 26 20-26h15v54H68V48L50 71 32 48v29z%22/></svg>'
         }
       ]
     }
   },
-  css: ['~/assets/css/tailwind.css'],
-  vite: {
-    plugins: [
-      tailwindcss(),
-    ],
-  },
+  css: ['~/assets/css/main.css'],
+  // Nitro's timing plugin generates a relative import that breaks nested Vue shims.
+  nitro: { timing: false },
   modules: [
     '@nuxt/image'
   ]
